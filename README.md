@@ -1,14 +1,8 @@
 # An-Interactive-Modern-City-Simulation
 Computer graphics project
 #
-An Interactive Modern City Simulation built with OpenGL (GLUT): animated amusement park, metro rail, airplanes, road traffic, boats and rain, with timer-based animation and keyboard control.
-
-
-
-# An Interactive Modern City Simulation
-
 A Computer Graphics project built with OpenGL (GLUT). It brings several animated city and nature
-scenarios together.
+scenarios together.An Interactive Modern City Simulation built with OpenGL (GLUT): animated amusement park, metro rail, airplanes, road traffic, boats and rain, with timer-based animation and keyboard control.
 
 ## Scenarios
 - Amusement park: rotating Ferris wheel, moving clouds and sun
